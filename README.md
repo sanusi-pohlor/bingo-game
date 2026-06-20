@@ -1,48 +1,50 @@
-## BingoGame@home
-วิธีเล่น
-- ผู้เล่นต้องมีอย่างน้อย 2 คนขึ้นไป
-- เลือกขนาดตารางที่ต้องการเล่น (เช่น 3x3, 4x4, 5x5)
-- สุ่มตัวเลขในตาราง หรือกำหนดตัวเลขเองเพื่อใช้วางกลยุทธ์
-- ผู้เล่นผลัดกันเลือกตัวเลขขึ้นมาครั้งละ 1 ตัว
-- หากตัวเลขที่ถูกเรียกตรงกับในตาราง ให้กดหรือทำเครื่องหมายที่ตัวเลขนั้น
-- เมื่อมีตัวเลขที่ถูกเลือกเป็นสีแดงครบ แนวตั้ง, แนวนอน หรือแนวทแยง จะได้รับ 1 แต้ม
-- ผู้ที่สะสมแต้มได้ครบตามเงื่อนไขของขนาดตารางที่เลือก จะเป็นผู้ชนะเกม
+# BingoGame@home 🎲
 
-## Demo : https://bingo-game-topaz.vercel.app/
+![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)
+![React](https://img.shields.io/badge/React-19-blue?logo=react)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-38B2AC?logo=tailwind-css)
 
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+**Demo:** [https://bingo-game-topaz.vercel.app/](https://bingo-game-topaz.vercel.app/)
 
-## Getting Started
+แอปพลิเคชันเกมบิงโกออนไลน์ที่สามารถเล่นกับเพื่อนๆ หรือครอบครัวได้ทุกที่ พัฒนาด้วย Next.js และ React
 
-First, run the development server:
+## 🎮 วิธีเล่น (How to play)
+
+1. ผู้เล่นต้องมีอย่างน้อย 2 คนขึ้นไป
+2. เลือกขนาดตารางที่ต้องการเล่น (เช่น 3x3, 4x4, 5x5 ไปจนถึง 8x8)
+3. สุ่มตัวเลขในตาราง หรือเลือกโหมด "เลือกตัวเลขเอง" (Manual Input) เพื่อกำหนดตัวเลขตามกลยุทธ์ของคุณ
+4. ผู้เล่นผลัดกันสุ่มเรียกตัวเลขขึ้นมาครั้งละ 1 ตัว
+5. หากตัวเลขที่ถูกเรียกตรงกับในตาราง ให้กดหรือทำเครื่องหมายที่ตัวเลขนั้น (ปุ่มจะเปลี่ยนเป็นสีแดง)
+6. เมื่อมีตัวเลขที่ถูกเลือกครบ แนวตั้ง, แนวนอน หรือแนวทแยง จะได้รับ 1 แต้ม (แถบที่ได้แต้มจะเปลี่ยนเป็นสีเขียวอัตโนมัติ)
+7. ผู้ที่สะสมแต้มได้ครบตามเงื่อนไขของขนาดตารางที่เลือก จะเป็นผู้ชนะเกม
+
+## ✨ ฟีเจอร์หลัก (Features)
+
+- **Custom Grid Size:** ปรับแต่งขนาดตารางบิงโกได้ตั้งแต่ 3x3 ไปจนถึง 8x8
+- **Auto / Manual Board:** กดสุ่มกระดานอัตโนมัติ หรือเลือกจัดวางตัวเลขแต่ละช่องบนกระดานด้วยตัวเองได้
+- **Auto Scoring:** คำนวณแต้มอัตโนมัติเมื่อเรียงครบแถว (แนวนอน, แนวตั้ง, แนวทแยง)
+- **Winning Animation:** มีเอฟเฟกต์พลุกระดาษ (Confetti) พร้อมป๊อปอัปเมื่อชนะเกม
+- **Responsive Design:** รองรับการใช้งานทั้งบนคอมพิวเตอร์และโทรศัพท์มือถือ
+
+## 🚀 การติดตั้งและรันโปรเจกต์ (Getting Started)
+
+ติดตั้งไลบรารีและเริ่มต้นรันในโหมด Development:
 
 ```bash
+# 1. ติดตั้ง Dependencies
+npm install
+# หรือ yarn install / pnpm install
+
+# 2. รันเซิร์ฟเวอร์
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+# หรือ yarn dev / pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+เปิดเบราว์เซอร์ไปที่ [http://localhost:3000](http://localhost:3000) เพื่อเข้าเล่นเกม
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🛠️ เทคโนโลยีที่ใช้ (Tech Stack)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js](https://nextjs.org/) (App Router)
+- [React](https://react.dev/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [canvas-confetti](https://www.npmjs.com/package/canvas-confetti)
