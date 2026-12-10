@@ -342,9 +342,10 @@ export default function Home() {
 
         {/* Bingo Grid */}
         <div
-          className={`grid ${cellGapClass} w-full mx-auto select-none`}
+          className={`grid ${cellGapClass} w-full aspect-square mx-auto select-none`}
           style={{
             gridTemplateColumns: `repeat(${gridSize}, minmax(0, 1fr))`,
+            gridTemplateRows: `repeat(${gridSize}, minmax(0, 1fr))`,
           }}
         >
           {Array.from({ length: totalCells }, (_, index) => {
@@ -387,7 +388,7 @@ export default function Home() {
                     handleSelectionClick(key);
                   }
                 }}
-                className={`aspect-square w-full rounded-xl flex items-center justify-center font-bold transition-all duration-150 active:scale-95 cursor-pointer shadow-xs ${cellTextClass} ${cellStyle}`}
+                className={`w-full h-full min-w-0 min-h-0 rounded-xl flex items-center justify-center font-bold transition-all duration-150 active:scale-95 cursor-pointer shadow-xs ${cellTextClass} ${cellStyle}`}
               >
                 {displayValue}
               </button>
